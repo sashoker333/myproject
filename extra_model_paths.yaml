@@ -1,0 +1,11 @@
+comfy_from_volume:
+    base_path: /models
+    checkpoints: checkpoints
+    loras: loras
+    vae: vae
+    upscale_models: upscale_models
+    clip_vision: clip_vision
+    ipadapter: ipadapter
+    embeddings: embeddings
+    controlnet: controlnet
+    ultralytics_bbox: ultralytics/bbox
